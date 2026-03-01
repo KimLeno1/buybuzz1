@@ -1,0 +1,21 @@
+{
+  "name": "Buy Buzz Data Spot",
+  "short_name": "BuyBuzz",
+  "description": "Ghana's premier destination for instant mobile data top-ups and digital services.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#004F71",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
